@@ -35,10 +35,10 @@ Each virtual object is comprised of a
 * 64 bit integer describing the total virtual object size, which may be less than or equal to the total amount of space specified within the extents.
 * 64 bit integer describing the number of extents within the virtual object
 
-Each extent is comprised of 
+A virtual object may have 1 or more extents. Each _extent_ is comprised of 
 
-*A 64 bit integer the start address of the extent
-*A 64 bit integer for the number of blocks the extent covers
+* A 64 bit integer the start address of the extent
+* A 64 bit integer for the number of blocks the extent covers
 
 
 
