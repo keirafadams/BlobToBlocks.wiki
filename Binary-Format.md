@@ -6,11 +6,17 @@ The intent is that regardless of language/client this is the common format for c
 
 Maximum descriptor size 64 KiB (65536 bytes)
 
-Descriptor Length (bytes) | Number of Args | Args | NR of Input Objects | Virt Objs | Nr of Output Objects | Virt Objs
+Descriptor Length (bytes) | operations string length |operations string | Number of Args | Args | NR of Input Objects | Virt Objs | Nr of Output Objects | Virt Objs
 
 **_Descriptor Length_**
 
 64 bit integer describing total length of the compute descriptor and internal components
+
+**_operations string length_**
+64 bit integer, describes length of operations string.
+
+**_Operations string_**
+string naming the function or operation to be called
 
 _**Number of Args**_
 
