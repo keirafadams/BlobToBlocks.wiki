@@ -13,9 +13,11 @@ Descriptor Length (bytes) | operations string length |operations string | Number
 64 bit integer describing total length of the compute descriptor and internal components
 
 **_operations string length_**
+
 64 bit integer, describes length of operations string.
 
 **_Operations string_**
+
 string naming the function or operation to be called
 
 _**Number of Args**_
